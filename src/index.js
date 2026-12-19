@@ -16,7 +16,6 @@ const LLMS_TXT = `# maxwell
 > Counterfactual physics testbench for evolving and stress-testing sub-1 KB System 0 neural gatekeepers before touching real hardware or live traffic.
 
 Site: https://maxwell.customer0.dev
-Brand: https://maxwell.customer0.dev/brand
 Repo: https://github.com/acoyfellow/maxwell
 
 ## MCP Endpoint
@@ -138,7 +137,6 @@ const LANDING_HTML = `<!doctype html>
   <nav>
     <a class="brand" href="/">${MARK_SVG}<span>maxwell</span></a>
     <div class="links">
-      <a href="/brand">brand</a>
       <a href="/llms.txt">llms.txt</a>
       <a href="/status.json">status.json</a>
       <a href="https://github.com/acoyfellow/maxwell">github</a>
@@ -210,7 +208,7 @@ const LANDING_HTML = `<!doctype html>
 
   <footer>
     <span>maxwell · open source MIT · simulated physics calibrated from physical runs</span>
-    <span><a href="/brand" style="color:var(--dim)">/brand</a> · <a href="/status.json" style="color:var(--dim)">status.json</a> · <a href="/llms.txt" style="color:var(--dim)">llms.txt</a></span>
+    <span><a href="/status.json" style="color:var(--dim)">status.json</a> · <a href="/llms.txt" style="color:var(--dim)">llms.txt</a></span>
   </footer>
 </div>
 

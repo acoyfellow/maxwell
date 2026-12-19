@@ -3,7 +3,7 @@
 **Counterfactual physics testbench for System 0 gatekeepers.**
 
 Open source. **You deploy it to your own Cloudflare account.** It is not a hosted service.  
-Site: https://maxwell.customer0.dev · Brand: https://maxwell.customer0.dev/brand
+Site: https://maxwell.customer0.dev
 
 Named after Maxwell’s Demon (1867) — the microscopic gatekeeper at the boundary between information and heat. `maxwell` simulates calibrated hardware and gateway physics (thermals, power draw, memory ceiling, retry/spend storms) in milliseconds inside a Cloudflare Worker so you can inject faults, compare 4 forks side-by-side, and evolve `< 1 KB` System 0 neural gatekeepers before deploying them to physical ARM64 hardware, `coi`, or `baro`.
 
