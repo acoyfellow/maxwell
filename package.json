@@ -1,0 +1,14 @@
+{
+  "name": "maxwell",
+  "version": "0.1.0",
+  "description": "Counterfactual physics testbench for evolving and stress-testing sub-1 KB System 0 neural gatekeepers before touching real hardware or live traffic.",
+  "type": "module",
+  "exports": {
+    ".": "./src/domain/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "bash proof/gate.sh"
+  },
+  "license": "MIT"
+}

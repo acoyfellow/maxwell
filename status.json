@@ -1,0 +1,12 @@
+{
+  "schema": "maxwell.status.v1",
+  "updatedAt": "2026-12-19",
+  "physicallyCalibrated": [
+    "R36S ARM64 wall AC operating point (+509 mA, 61.25 C peak SoC, 60.97 MiB peak RAM, 360/360 parity).",
+    "R36S ARM64 USB trickle sag abort (+110 mA under load causing battery drop).",
+    "R36S ARM64 thermal runaway abort (78.85 C > 65 C envelope)."
+  ],
+  "simulatedOnly": [
+    "Counterfactual 4-way fork replays and evolutionary weight search run inside a deterministic JS physics model — never a substitute for real physical hardware runs."
+  ]
+}
